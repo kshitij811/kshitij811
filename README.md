@@ -111,7 +111,9 @@ A final-year engineering project focused on improving delivery post office ident
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kshitij811&bg_color=0D1117&color=7DD3FC&line=7DD3FC&point=FFFFFF&area=true&area_color=0369A1&hide_border=true"/>
+  <a href="https://github.com/kshitij811">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kshitij811&theme=react-dark&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
+  </a>
 </p>
 
 <br/>
