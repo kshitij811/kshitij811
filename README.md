@@ -22,33 +22,24 @@
 
 <br/>
 
+
 ## 👨‍💻 Who I Am
 
-```javascript
-const kshitij = {
-    name: "Kshitij Arun Nawale",
-    title: "Aspiring Software Developer",
-    education: "BE Information Technology",
-    college: "D. Y. Patil College of Engineering, Pune",
-    graduation: 2027,
+Hi, I'm **Kshitij Nawale**, a final-year Information Technology engineering student passionate about software development and emerging technologies.
 
-    stack: {
-        languages: ["C++", "C", "Java", "JavaScript"],
-        frontend: ["HTML", "CSS", "React"],
-        backend: ["Node.js", "Express.js"],
-        databases: ["MySQL", "MongoDB"],
-        tools: ["Git", "GitHub", "VS Code", "Vercel"]
-    },
+- 🎓 **Education:** BE Information Technology at D. Y. Patil College of Engineering, Akurdi, Pune.
+- 💻 **Interests:** Software Development, Full-Stack Development and Artificial Intelligence.
+- 🌱 **Currently Learning:** Backend Development and Data Structures.
+- 🚀 **Passion:** Building practical and AI-integrated applications.
+- 💼 **Career Goals:** Open to internships and entry-level opportunities.
+- 📍 **Location:** Pune, Maharashtra, India.
 
-    currentlyLearning: ["DSA", "Backend Development"],
-    interests: ["Full Stack Development", "AI"],
-    openToWork: true,
-
-    motto: "Code. Learn. Build."
-};
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=7DD3FC&center=true&vCenter=true&width=350&lines=Code.+Learn.+Build." alt="Animated Motto"/>
+</p>
 
 <br/>
+
 
 ## ⚡ Tech Stack
 
