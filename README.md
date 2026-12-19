@@ -1,73 +1,70 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=200&section=header&text=kshitij811&fontSize=60&animation=twinkling&fontColor=ffffff&desc=IT%20Student&descAlignY=60&descSize=20" width="100%"/>
+<h1 align="center">Hi, I'm Kshitij Nawale 👋</h1>
 
-<a href="https://github.com/kshitij811">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=IT+Student;C%2B%2B+%7C+C+%7C+Java+Developer;Frontend+with+HTML%2C+CSS+%26+JavaScript;Always+learning%2C+always+building" alt="Typing SVG" />
-</a>
+<h3 align="center">
+Aspiring Software Developer | IT Engineering Student
+</h3>
 
-<br/>
+## About Me
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black)
+- 🎓 Final-year BE Information Technology student at D. Y. Patil College of Engineering, Akurdi, Pune.
+- 💻 Interested in Software Development and Full-Stack Development.
+- 🌱 Currently learning Backend Development and Data Structures.
+- 🤖 Exploring AI-integrated web applications.
+- 🎯 Open to internships and entry-level software development opportunities.
 
-![Profile Views](https://komarev.com/ghpvc/?username=kshitij811&color=7dd3fc&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/kshitij811?style=for-the-badge&color=7dd3fc&label=Followers)
+## Tech Stack
 
-</div>
+### Programming Languages
 
-<br/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## 🧑‍💻 Who I Am
+### Web Development
 
-```typescript
-const kshitij811 = {
-  title: "IT Student",
-  stack: {
-    languages: ["C++", "C", "Java"],
-    frontend: ["HTML", "CSS", "JavaScript"],
-  },
-  launchedProjects: [],
-  certifications: [],
-  status: "Learning, coding, and growing every day",
-  openTo: "Internships & entry-level opportunities",
-};
-```
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-<br/>
+### Databases
 
-## 🛠️ Tech Stack
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Languages**
+### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=cpp,c,java" />
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Frontend**
+## Featured Projects
 
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+### AI Exam Notes Generator
 
-<br/>
+An AI-powered web application that helps students generate structured study notes using generative AI.
 
-## 📊 GitHub Stats
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Generative AI.
 
-<div align="center">
+[View Live Project](https://exam-notes-generatorr-237f.vercel.app/)
 
-<img src="https://github-readme-stats.vercel.app/api?username=kshitij811&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&hide_border=false" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshitij811&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&hide_border=false" width="49%" />
+### AI-Powered Delivery Post Office Identification System
 
-<br/>
+A final-year engineering project aimed at improving delivery post office identification using postal address and PIN code information.
 
-<img src="https://streak-stats.demolab.com?user=kshitij811&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" width="70%" />
+## GitHub Stats
 
-<br/><br/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kshitij811&show_icons=true&theme=github_dark&hide_border=true)
 
-<img src="https://github-profile-trophy.vercel.app/?username=kshitij811&no-frame=true&no-bg=true&theme=nord" width="90%" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kshitij811&layout=compact&theme=github_dark&hide_border=true)
 
-<br/><br/>
+## Connect With Me
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kshitij811&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&hide_border=true" width="90%" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kshitij-nawale-0a60782a5/)
 
-</div>
+---
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer" width="100%"/>
+<p align="center">Code. Learn. Build.</p>
