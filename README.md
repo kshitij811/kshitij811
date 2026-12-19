@@ -1,73 +1,146 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=200&section=header&text=kshitij811&fontSize=60&animation=twinkling&fontColor=ffffff&desc=IT%20Student&descAlignY=60&descSize=20" width="100%"/>
+<!-- Animated Header -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7DD3FC,100:0369A1&height=240&section=header&text=Kshitij%20Nawale&fontSize=55&fontColor=ffffff&fontAlignY=32&desc=Aspiring%20Software%20Developer&descSize=20&descAlignY=55&animation=fadeIn" />
+</p>
 
-<a href="https://github.com/kshitij811">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=IT+Student;C%2B%2B+%7C+C+%7C+Java+Developer;Frontend+with+HTML%2C+CSS+%26+JavaScript;Always+learning%2C+always+building" alt="Typing SVG" />
-</a>
+<!-- Animated Typing Text -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=500&lines=Final+Year+IT+Student;Aspiring+Software+Developer;Java+%7C+JavaScript+%7C+SQL;Full+Stack+Development;Exploring+Artificial+Intelligence;Code.+Learn.+Build." alt="Typing Animation"/>
+</p>
+
+<!-- Open To Work -->
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN_TO_WORK-7DD3FC?style=for-the-badge&logoColor=black"/>
+</p>
+
+<!-- Profile Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kshitij811&label=PROFILE+VIEWS&color=7dd3fc&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/kshitij811?label=FOLLOWERS&style=for-the-badge&color=7dd3fc&labelColor=30343f"/>
+</p>
 
 <br/>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black)
+## 👨‍💻 Who I Am
 
-![Profile Views](https://komarev.com/ghpvc/?username=kshitij811&color=7dd3fc&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/kshitij811?style=for-the-badge&color=7dd3fc&label=Followers)
+```javascript
+const kshitij = {
+    name: "Kshitij Arun Nawale",
+    title: "Aspiring Software Developer",
+    education: "BE Information Technology",
+    college: "D. Y. Patil College of Engineering, Pune",
+    graduation: 2027,
 
-</div>
+    stack: {
+        languages: ["C++", "C", "Java", "JavaScript"],
+        frontend: ["HTML", "CSS", "React"],
+        backend: ["Node.js", "Express.js"],
+        databases: ["MySQL", "MongoDB"],
+        tools: ["Git", "GitHub", "VS Code", "Vercel"]
+    },
 
-<br/>
+    currentlyLearning: ["DSA", "Backend Development"],
+    interests: ["Full Stack Development", "AI"],
+    openToWork: true,
 
-## 🧑‍💻 Who I Am
-
-```typescript
-const kshitij811 = {
-  title: "IT Student",
-  stack: {
-    languages: ["C++", "C", "Java"],
-    frontend: ["HTML", "CSS", "JavaScript"],
-  },
-  launchedProjects: [],
-  certifications: [],
-  status: "Learning, coding, and growing every day",
-  openTo: "Internships & entry-level opportunities",
+    motto: "Code. Learn. Build."
 };
 ```
 
 <br/>
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
-**Languages**
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,c,java" />
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,js&theme=dark&perline=6"/>
+</p>
 
-**Frontend**
+**Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark&perline=6"/>
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark&perline=6"/>
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark&perline=6"/>
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark&perline=6"/>
+</p>
+
+<br/>
+
+## 🚀 Featured Projects
+
+### AI Exam Notes Generator
+
+An AI-powered full-stack web application designed to generate structured and exam-oriented study notes.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,vercel&theme=dark&perline=5"/>
+</p>
+
+<a href="https://exam-notes-generatorr-237f.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-7DD3FC?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+### AI-Powered Delivery Post Office Identification System
+
+A final-year engineering project focused on improving delivery post office identification using AI and postal address information.
 
 <br/>
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=kshitij811&show_icons=true&bg_color=2D333F&title_color=7DD3FC&text_color=CBD5E1&icon_color=7DD3FC&border_color=7DD3FC&ring_color=7DD3FC&border_radius=10"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshitij811&layout=compact&bg_color=2D333F&title_color=7DD3FC&text_color=CBD5E1&border_color=7DD3FC&border_radius=10"/>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=kshitij811&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&hide_border=false" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshitij811&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&hide_border=false" width="49%" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=kshitij811&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" width="70%" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=kshitij811&no-frame=true&no-bg=true&theme=nord" width="90%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kshitij811&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&hide_border=true" width="90%" />
-
-</div>
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=kshitij811&background=2D333F&border=7DD3FC&stroke=7DD3FC&ring=7DD3FC&fire=7DD3FC&currStreakNum=7DD3FC&sideNums=CBD5E1&currStreakLabel=7DD3FC&sideLabels=CBD5E1&dates=94A3B8&border_radius=10"/>
+</p>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7dd3fc&height=120&section=footer" width="100%"/>
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kshitij811&bg_color=0D1117&color=7DD3FC&line=7DD3FC&point=FFFFFF&area=true&area_color=0369A1&hide_border=true"/>
+</p>
+
+<br/>
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kshitij-nawale-0a60782a5/">
+    <img src="https://img.shields.io/badge/LINKEDIN-7DD3FC?style=for-the-badge&logo=linkedin&logoColor=black"/>
+  </a>
+  <a href="https://github.com/kshitij811">
+    <img src="https://img.shields.io/badge/GITHUB-7DD3FC?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=400&lines=Always+Learning.;Always+Building.;Always+Improving."/>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7DD3FC,100:0369A1&height=120&section=footer"/>
+</p>
